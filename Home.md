@@ -1,10 +1,14 @@
-#Protocol Introduction  
-The Open Index Protocol is a decentralized application (DApp) which unites a peer-to-peer distribution network (IPFS), a micropayments blockchain (Bitcoin), and a blockchain designed specifically to store messages.
+#Technical Overview  
+The Open Index Protocol is a decentralized application (DApp) that facilitates the distribution of original digital content ([Artifacts](artifacts)). It uses a peer-to-peer distribution network ([IPFS](IPFS)), a micropayments blockchain ([Bitcoin](Bitcoin)), and a blockchain designed specifically to store messages ([Florincoin](Florincoin)).  
 
-It’s primary purpose is to establish a fully decentralized Index of publish messages describing and facilitating the distribution of original content(artifacts). Publishers retain full control of their artifacts, but because it is stored in a blockchain the index is not centrally controled by anyone and is transparent to the community at-large. The individual publish messages describe (1)commerce & tipping preferences, (2)how media files can be found and distributed to end users, (3)cataloguing and descriptive information, (4)meta tags and more. Thru the use of a standardized schema for JSON messages and a simple set of mutually agreed-upon rules for core functions, the following permission-less jobs result:
+Unlike [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol), OIP does not function as a [request-response protocol](https://en.wikipedia.org/wiki/Request%E2%80%93response), but rather a permissionless content publishing and consumption protocol. In other words, the protocol describes a set of rules one must follow in order to publish content, and a set of rules one must follow in order to consume content, but neither of these actions depend on responses from a remote server. As a result, there is a very real possibility of zero-downtime functionality, and published content will not disappear if someone stops paying a server bill somewhere.  
 
-* Retailers of artifacts published in the index  
-* Promoters of artifacts published to the index  
-* AutoMiners contributing proofs-of-work to the mutual protection of the Index of artifacts  
-* AutoDistributor provide storage and distribution services for the media files published to the index  
-* Publishers of original content to the index  
+The action of running HTTP software by a large collective of servers resulted in the World Wide Web, a single thing in our minds, but in reality not actually a "single" thing. The World Wide Web is... just that, a web of individual services running on individually hosted servers all around the world. Links connect the pieces of the web, but it doesn't have any unified center - no index of its contents. Search engines filled this need by crawling and cataloging the various branches of the web so that it could be browsed and discovery could happen as a layer on top of HTTP.  One of the major benefits of OIP, on the other hand, is that it establishes a fully decentralized - and also unified - index of published content, which means end users can browse and search its entire contents without needing to rely on 3rd party services.  
+
+Publishers of Artifacts to the index retain full control of their content, but because it is stored in a blockchain the index itself is not centrally controlled by anyone and is completely transparent to the community at-large. The individual publish messages in the index describe (1)commerce & tipping preferences, (2)how media files can be found and distributed to end users, (3)cataloguing and descriptive information, (4)meta tags and more. Thru the use of a standardized schema for JSON messages and a simple set of mutually agreed-upon rules for core functions, the following permission-less jobs result:
+
+* [Retailers](Retailers) of artifacts published in the index  
+* [Promoters](Promoters) of artifacts published to the index  
+* [AutoMiners](Autominers) contributing proofs-of-work to the mutual protection of the Index of artifacts  
+* [AutoDistributors](AutoDistributors) provide storage and distribution services for the media files published to the index  
+* [Publishers](Publishers) of original content to the index  
