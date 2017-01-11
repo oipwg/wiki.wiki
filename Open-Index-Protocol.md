@@ -371,7 +371,3 @@ Formula for calculating the fee to publish a commercial artifact:
 	2. Trade tokens for Bitcoin (Reserve Cryptocurrency)
 	3. Use tokens to Publish
 	4. Re-mine tokens
-
-#Footer
-1 - Feb 20, 2014 - [https://forum.ethereum.org/discussion/427/](https://forum.ethereum.org/discussion/427/) - "MovieCoin: worldwide secure distro of movies & payment system to connect contentcreators & audiences"  
-2 - Feb 22, 2014 - [https://forum.ethereum.org/discussion/440/](https://forum.ethereum.org/discussion/440/) - "ArchiveChain (or maybe AlexandriaChain?)"
