@@ -1,8 +1,8 @@
 Introduction  
 
-1. An Open and Unified Index
-2. Technical Overview
-3. History
+1. [An Open and Unified Index](Open-Index-Protocol#an-open-and-unified-index)
+2. [Technical Overview](Open-Index-Protocol#technical-overview)
+3. [History](Open-Index-Protocol#history)
 4. Rights-Holders (Responsibility-Holders)
 	2. Publisher
 	3. Historian
