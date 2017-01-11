@@ -1,25 +1,75 @@
-1. Technical Overview
-1. Key Holders
-  1. Publishers
-  1. Autominers
-  1. Promoters
-  1. Historians
-1. Signed Messages
-  1. Artifacts
-  1. History Records
-1. Protocol Daemons
-  1. OIP Daemon
-  1. Florincoind
-  1. Bitcoind
-    1. Bitcoin payments
-    1. Counterparty assets
-  1. IPFS Daemon
----
-1. Decentralized Software Stack
-  1. Decentralized Full Node (end user or server)
-  1. Retailer (web server)
-  1. Autominer Pool (web server)
-  1. Autominer Node (end user)
-  1. AutoDistributor Node (end user)
-  1. Promoter (end user)
- 
+Introduction  
+
+1. An Open and Unified Index
+2. Technical Overview
+3. History
+4. Rights-Holders (Responsibility-Holders)
+	2. Publisher
+	3. Historian
+5. Signed-Messages
+	1. Rights-Holder Registration
+		1. Historian
+		2. Publisher
+		3. Names
+	2. Service-Provider Registration
+		1. Retailer
+		2. Promoters
+		3. Autominer
+		4. Autodistributor
+		5. Pool
+	3. Records
+		1. Blockchain data
+		2. Social media
+		3. Public APIs
+	4. Artifacts
+		1. Publish
+		2. Edit
+		3. Reassign
+		4. Deactivate
+6. Service-Providers
+	1. Retailer (front ends)
+	2. Promoters (on social media)
+	3. Autominers (Tradebot)
+	4. POW Pools (Historians)
+	5. Ad-markets
+7. The Unidex Namespace
+	1. Reserved Names
+	2. Social DRP
+	3. Squatting
+8. Fees
+	1. Calculating the cost of a token
+	2. Name registration fee calculation
+	3. Artifact Publishing fee calculation 
+9. Subscriptions
+	1. Publisher subscriptions
+	2. taste-makers
+	3. black-lists
+		1. DMCA takedown notices & other pirated content
+		2. child pornography & other widely unlawful content 
+10. Protocol Daemons
+	1. OIP Daemon
+		1. API endpoints & documentation
+	2. Florincoind
+		1. Why UniDex is on Florincoin blockchain
+		2. Florincoin network for micropayments
+	3. Bitcoind
+		1. Bitcoin network for payments
+		2. Counterparty assets on Bitcoin blockchain
+	4. IPFS Daemon  
+11. User Interfaces  
+	1. Media players
+		1. Alexandria.io (reference client)
+			1. browser-web
+			2. publisher-web
+			3. paywall-web
+		2. Tokenly Music
+	2. Media Search Engines
+		1. WeGetMusic
+	3. Browser Extensions
+		1. Pocket
+		2. ProTip
+12. Full Sequence of Operations
+	1. Mine tokens
+	2. Trade tokens for Bitcoin (Reserve Cryptocurrency)
+	3. Use tokens to Publish
+	4. Re-mine tokens
