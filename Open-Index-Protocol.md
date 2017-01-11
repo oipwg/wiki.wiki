@@ -74,115 +74,23 @@ A **Signed Message** (SM) is a transaction-comment or series of [multipart](http
 
 ###Artifact Messages
 * Publish:
-<pre>{  
-    "oip-041":{  
-        "artifact":{  
-            "publisher":"$PublisherAddress",
-            "timestamp":1234567890,
-            "type":"$ArtifactType",
-            "info":{  
-                "title":"$ArtifactTitle",
-                "description":"$ArtifactDescription",
-                "year":1234,
-                "extraInfo":{  
-                    "artist":"$Creator",
-                    "company":"$Distributor",
-                    "composers":[  
-                        "$Composer1",
-                        "$Composer2"
-                    ],
-                    "copyright":"",
-                    "usageProhibitions":"",
-                    "usageRights":"",
-                    "tags":[  
-                        "$ArtifactTag1",
-                        "$ArtifactTag2"
-                    ]
-                }
-            },
-            "storage":{  
-                "network":"IPFS",
-                "location":"$IPFSAddress",
-                "files":[  
-                    {  
-                        "disallowBuy":true,
-                        "dname":"$DisplayName",
-                        "duration":123,
-                        "fname":"$FileName",
-                        "fsize":123,
-                        "minPlay":"$minPlayPriceUSD",
-                        "sugPlay":"$suggestedPlayPriceUSD",
-                        "promo":"$CutForPromoterSales",
-                        "retail":"$CutForPlatformSales",
-                        "ptpFT":12,
-                        "ptpDT":34,
-                        "ptpDA":56,
-                        "type":"$MediaType",
-                        "tokenlyID":"$SongTokenlyID"
-                    },
-                    {  
-                        "dissallowPlay":true,
-                        "dname":"$DisplayName",
-                        "duration":123,
-                        "fname":"$FileName",
-                        "fsize":123,
-                        "minBuy":"$minBuyPriceUSD",
-                        "sugBuy":"$suggestedBuyPriceUSD",
-                        "promo":"$CutForPromoterSales",
-                        "retail":"$CutForPlatformSales",
-                        "type":"$MediaType",
-                        "tokenlyID":"$SongTokenlyID"
-                    },
-                    {  
-                        "dname":"$DisplayName",
-                        "duration":123,
-                        "fname":"$FileName",
-                        "fsize":123,
-                        "minPlay":"$minPlayPriceFiat",
-                        "sugPlay":"$suggestedPlayPriceFiat",
-                        "minBuy":"$minBuyPriceFiat",
-                        "sugBuy":"$suggestedBuyPriceFiat",
-                        "promo":"$CutForPromoterSales",
-                        "retail":"$CutForPlatformSales",
-                        "ptpFT":12,
-                        "ptpDT":34,
-                        "ptpDA":56,
-                        "type":"$MediaType",
-                        "tokenlyID":"$SongTokenlyID"
-                    },
-                    {  
-                        "dname":"Cover Art",
-                        "fname":"$CoverArtFilename",
-                        "fsize":123,
-                        "type":"coverArt",
-                        "storage":{  
-                            "network":"HTTP",
-                            "location":"$ThumbnailURL"
-                        }
-                    }
-                ]
-            },
-            "payment":{  
-                "fiat":"$fiat_id",
-                "scale":"1000:1",
-                "sugTip":[  
-                    123,
-                    123,
-                    123
-                ],
-                "tokens":{  
-                    "btc":"$BitcoinAddress",
-                    "early":"",
-                    "mtmcollector":"",
-                    "mtmproducer":"",
-                    "happybirthdayep":"",
-                    "ltbcoin":""
-                }
-            },
-            "varID":""
-        },
+<pre>
+{
+	    "oip-041":{
+	        "artifact":{
+					"publisher":"$PublisherAddress",
+					"timestamp":1234567890,
+					"type":"$ArtifactType",
+					"info":{
+						"title":"$ArtifactTitle",
+						"description":"$ArtifactDescription",
+						"year":1234,
+						"extraInfo":{
+						...
+						}
+        		},
         "signature":"$IPFSAddress-$PublisherAddress-$timestamp"
-    }
+	    }
 }
 </pre>
 * Edit:
@@ -349,6 +257,7 @@ Fill in some deets
 
 ---
 #The Unidex Namespace
+###Rules and Prereserved Names
 * applications exist within a single global namespace  
 * Several generic application names will be registered by the [Open Index Protocol Working Group](#open-index-protcol-working-group), but most will be commercial trade names  
 * publishernames exist within a single global namespace  
@@ -398,21 +307,12 @@ Fill in some deets
 * All protocol-compliant applications will be subscribed to this list, so when a name has been challenged successfully, the earlier registration message will be considered void
 * The recently sent publishername registration message (which opened the case) will be considered valid, as Libraryd will see no earlier claims to the name.
 
-#Reference Software
-##Unidex Daemon Suite
-* OIP Daemon  
-* Florincoind  
-* Bitcoind
-* IPFS Daemon
-
-##Web-Applications and User Interfaces  
-* **Browser**:
-* **Publisher**:
-* **OIP-NPM**: a node.js module built to facilitate publishing and submitting changes to the unidex. [Source code]()  
-* **Paywall-Web**: 
-* **TradeBot-Web**: 
-
 #Fees
+##Calculating the cost of a token
+
+##Name registration fee calculation
+
+##Artifact Publishing Fee calculation
 **Artifact Publish**  
 The OIP formula for calculating the publish fee is closed-loop and based on inputs found either in the Florincoin blockchain or in the publish message. It is calculated as a function of either (1) commercial value to the Publisher or (2) if it is being offered for free, as a function of its size in the blockchain.
 
@@ -425,6 +325,53 @@ Formula for calculating the fee to publish a commercial artifact:
 [if ( C < Cv, C, (( log (C) - log (Cv) ) x (Cv / C ) x D ) + Cv )](https://github.com/oipwg/oip-sdk/blob/master/formulae.md#pc)
 </pre>
 
+#Subscriptions
+**Publisher Subscriptions**
+
+**Taste-Makers**
+
+##Blacklists
+		1. DMCA takedown notices & other pirated content
+		2. child pornography & other widely unlawful content 
+
+#Unidex Software
+##Daemons
+* OIP Daemon
+	* API endpoints & documentation  
+* Florincoind  
+	* Why UniDex is on Florincoin blockchain
+	* Florincoin network for micropayments
+* Bitcoind
+	* Bitcoin network for payments
+	* Counterparty assets on Bitcoin blockchain
+* IPFS Daemon
+
+##Web-Applications and User Interfaces  
+###Media Players
+####Tokenly Music
+* [Tokenly Music]():
+
+####ΛLΞXΛNDRIΛ (reference client)
+* **Browser**: [Interface]() [Source Code]() *Includes Paywall-Web*
+* **Publisher**:  *Includes TradeBot & Coinbase Buy Widget* [Interface]() [Source Code]()
+
+* **OIP-NPM**: a node.js module built to facilitate publishing and submitting changes to the unidex. [Source code]()
+
+###Media Search Engines
+####WeGetMusic
+* **WeGetMusic**: from the founder of musicsupervisor.com, Barry Coffing, a meta-data driven search engine based upon the lessons learned from years of running one of the most popular music supervisor services in Hollywood.
+
+###Web Browser Extensions
+####Tokenly's *Pocket*
+
+####ProTip
+
+#Full Sequence of Operations
+	1. Mine tokens
+	2. Trade tokens for Bitcoin (Reserve Cryptocurrency)
+	3. Use tokens to Publish
+	4. Re-mine tokens
+
 #Footer
-1 - Feb 20, 2014 - https://forum.ethereum.org/discussion/427/ - "MovieCoin: worldwide secure distro of movies & payment system to connect contentcreators & audiences"
-2 - Feb 22, 2014 - https://forum.ethereum.org/discussion/440/ - "ArchiveChain (or maybe AlexandriaChain?)"
+1 - Feb 20, 2014 - [https://forum.ethereum.org/discussion/427/](https://forum.ethereum.org/discussion/427/) - "MovieCoin: worldwide secure distro of movies & payment system to connect contentcreators & audiences"  
+2 - Feb 22, 2014 - [https://forum.ethereum.org/discussion/440/](https://forum.ethereum.org/discussion/440/) - "ArchiveChain (or maybe AlexandriaChain?)"
