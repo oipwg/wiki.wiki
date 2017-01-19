@@ -5,7 +5,7 @@
 
 ###Spring 2014
 * **February** Devon Read & Amy Oliveira initially propose two ideas for ["ArchiveChain"]() & ["Moviecoin"]() on an Ethereum "DApps" discussion board.
-* **March** Ryan Taylor, a web developer on ethereum and so on, and [Joseph Fiscella](https://www.youtube.com/watch?v=0U7MXAYCXGc), an early beleiver in Florincoin and one of the early voices in the coloredcoin discussion join the project.
+* **March** [Ryan Taylor](https://twitter.com/AdjyLeak), a web developer on ethereum and bitcoin magazine and so on, and [Joseph Fiscella](https://www.youtube.com/watch?v=0U7MXAYCXGc), an early beleiver in Florincoin and one of the early voices in the coloredcoin discussion join the project.
 * **April** Blockchain Technology Group is founded & Devon presents the concepts that will eventually become Alexandria to an Ethereum meetup group in San Diego: [Video (Choose **Apr 14 - Introducing the Idea to a Meetup**)](https://alexandria.io/browser/#/5a8147046e2f0a04515873ff866fabaef0dee960a8e684099a4967cffee7fa0c)
 
 ###Summer 2014
