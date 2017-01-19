@@ -27,7 +27,9 @@
 * **May** - Deprecated support for Bittorrent Mainline DHT in favor of Protocol Lab's fully open source peer to peer networking protocol ["IPFS"]().
 
 ###Summer 2015
-* Released Alexandria version 0.5.0 with growing support for web interaction. Added "web-paywall" & "pin to play" function to demonstrate a proof of concept of "soft access control".
+* Released Alexandria version 0.5.0 with growing support for web interaction.
+* [Skyler](https://github.com/OstlerDev), [Bitspill](https://github.com/bitspill) & [Chris](https://github.com/cchrysostom) join the Alexandria project
+* Added "web-paywall" & "pin to play" function to demonstrate a proof of concept of "soft access control".
 
 ###Fall 2015
 * **10/03/15** - Published first piece of media by a major media personality, Imogen Heap. The original publish message in the [blockchain](https://explorer.alexandria.io/tx/?txid=b90ade123f0d55f5f4a55790419dfe2b49afe3e64acc630835bb14cfd3c914ec) a more recent republish of the [song](https://alexandria.io/browser/#/acaf20dc646bd6c1b15e917a0d7c5c062fc3503befc7c59fbbbbe5509744a88f) and its [music video](https://alexandria.io/browser/#/add7a21dcc7027b73576d248a1969455a0fe9ac9391c1ab4bba05a8c797a873d).
