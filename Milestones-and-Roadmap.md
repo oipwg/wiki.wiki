@@ -1,0 +1,77 @@
+#Milestones
+
+###Winter 2013/2014
+* An anonymous developer going by the moniker SkyAngel releases a fork of Litecoin called [Florincoin](https://github.com/florincoin/florincoin), designed to support sending messages with transactions without altering consensus functionality at all and respecting the tx-fee functionality to attach a protocol-wide cost for data stored in the blockchain.
+
+###Spring 2014
+* **February** Devon Read & Amy Oliveira initially propose two ideas for ["Archivechain"]() & ["Moviecoin"]() on an Ethereum "DApps" discussion board.
+* **March** Ryan Taylor, a web developer on ethereum and so on, and Joseph Fiscella, an early beleiver in Florincoin and one of the early voices in the coloredcoin discussion join the project.
+* **April** Blockchain Technology Group is founded & Devon presents the concepts that will eventually become Alexandria to an Ethereum meetup group in San Diego: [Click "meetup discussion 4/14"](#video-demos)
+
+###Summer 2014
+* Blocktech builds a proof of concept "Decentralized App" which stores and retreives "tweets" in the Florincoin blockchain
+* [First command message](https://explorer.alexandria.io/tx/?txid=6b294763fe23a0de0e18b0ac1fcab4db978cff08cd004f3d78d9402fa585f3c0) for [POC DApp](https://github.com/blocktech/project_alexandria_history_poc)
+* [one of our first data messages](https://explorer.alexandria.io/tx/?txid=c1e8349cf8df84762c3e4b4111de35897774e0ad6aaf21e9e18fe0f6d4a113bb)
+
+###Fall 2014
+* Demoed a POC of clouds of history found in the twitterverse at Vegas show, tested response to the idea of storing media files using similar methods, so that they are safely retreivable forever
+
+---
+
+###Spring 2015
+* **February**	- Joseph develops the "multipart" function: [first multipart message in blockchain](bd36f400cbc69cfa6944f76188541cc673095f622b5453f65581e54466d1dae3).
+* **2/20/15** - The world's first example of media published and retreived using a completely decentralized pipeline; bittorrent mainline DHT to transfer media files and a series of [blockchain](https://explorer.alexandria.io/tx/?txid=680da10894795eabada62169eb6415ca9cbff1a1db5d7aa0345ee4365937331c) messages to index meta data about the media files as well as the "magnet link" to find the files in the DHT *(Note, this video isnt presently visible in the browser, due to some upgrades to the protocol that we didnt care to provide backwards compatibility for - but the same media was republished using the new protocol [here](https://alexandria.io/browser/#/670249d0a2def189cd99b765ee0aaccd9a83a95102ea002f49b457ca88720437))*
+* **April** - First cat video published and distributed with completely decentralized tech [browser](https://alexandria.io/browser/#/d5d3e4ff576c3c918b4ecee0fc6c1378e0d285e023ba682f8b556f8169504b2c) | [blockchain](https://explorer.alexandria.io/tx/?txid=d5d3e4ff576c3c918b4ecee0fc6c1378e0d285e023ba682f8b556f8169504b2c) *(note, it does not currently work as we have deprecated Bittorrent Mainline support for now)*
+* **4/17/15** - Released Alexandria client v0.4 Alpha with support for publishing videos using a completely decentralized software stack and no reliance at all on DNS or other central points of failure. [Click "meetup discussion 4/14"](#video-demos) 
+* **May** - Deprecated support for Bittorrent Mainline DHT in favor of Protocol Lab's fully open source peer to peer networking protocol ["IPFS"]().
+
+###Summer 2015
+* Released Alexandria version 0.5.0 with growing support for web interaction. Added "web-paywall" & "pin to play" function to demonstrate a proof of concept of "soft access control".
+
+###Fall 2015
+* Published first piece of media by a major media personality, Imogen Heap. Tiny Human [song]() and its [music video]().
+* Successfully tested publishing and playback of 4K video.
+* Released version 0.5.1: [Click "meetup discussion 4/14"](#video-demos)
+
+---
+
+###Spring 2016
+* Forked LiteVault to add Florincoin support, launched [flovault zero-knowledge hosted wallet](flovault.alexandria.io) | [Source Code](https://github.com/dloa/FloVault/)
+* Forked BitPay's Insight blockchain explorer to add Florincoin support, launched [FlorInsight blockchain explorer](https://florinsight.alexandria.io) as well as Joseph Fiscella's [transaction message explorer](https://explorer.alexandria.io/)
+* Added support to open source pool software to archive "historian" information into all blocks it wins. Forms the foundation of historian summary api. Launched [unidex pool](https://api.alexandria.io/pool/)
+* Developed formulae for relating publishing fees to the security of the index, as a function of how tokens are priced internally.
+* Developed blacklist protocols to give service providers and front end partners a means to optionally filter out NSFW content, and/or to mandatorily filter out pirated media and other illegal content where applicable.
+
+###Summer 2016
+* Selected as first alternates at Concensus2016 "Proof of Work" pitch competition.
+* Released v0.5.7 with web-publisher, embeddable artifacts, pinbotwizard
+* Demo walkthru of web publishing to NYC meetup group: [Click "demo walkthru 6/16"](https://alexandria.io/browser/#/36d3712ce343b070b4b7e1438e8368c60de0f87fa08065a33254502b1e9f215b)
+* Developed *autominer api* to automatically rent mining rigs depending on current conditions, by using the historian data that unidex pool has begun archiving into the blockchain. [Source Code](https://github.com/oipwg/autominer-api)
+
+###Fall 2016
+* Added support for a number of new media types to web-publisher (Podcast, Book, Movie, Thing, HTML)
+* Integrated Coinbase's "Buy Widget" into paywall-web and tradebot-web to let end users buy Bitcoin using their credit or debit card.
+
+###Winter 2016
+* eVue joins the OIP working group
+* WeGetMusic joins the OIP working group
+* Tokenly joins the OIP working group and begins building their front end on the Open Index Protocol
+
+---
+
+###Roadmap for 2017 and beyond
+* Finish embedding support for social media platforms
+* release a universal browser extension to turn the whole web into our front end
+* release a developer SDK
+* finish a UI for Autominer and release it
+* add support for discussion threads/comments on artifacts (discus? on blockchain? steem?)
+* namespace registrations
+* peer to peer mining rig rental system
+* release CCFinder (creative commons finder) for autopublishing all found CC content
+* hardware authentication (Rivetz)
+* "cloud" rights locker for media purchases (tokenly)
+
+---
+
+###video demos:
+<iframe src="https://alexandria.io/browser/artifact.html#5a8147046e2f0a04515873ff866fabaef0dee960a8e684099a4967cffee7fa0c" width="860px" height="1000px"></iframe>
