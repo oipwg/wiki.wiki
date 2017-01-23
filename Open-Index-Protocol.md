@@ -9,6 +9,35 @@ Scores of servers around the world running [HTTP](https://en.wikipedia.org/wiki/
 It is worth noting that the high cost of crawling and mapping the web has effectively worked to stiffle competition amongst search and suggestion algorithms - that is, while the real value offered by a search engine is in how effectively it's algorithm matches search terms with relevent results, the cost of simply mapping the web first is so high that many startups with interesting approaches to search and suggestion algorithms were never able to get off the ground. One of the most significant benefits of OIP, on the other hand, is that it establishes a fully decentralized - and also unified - index of published content, and anyone can develop search and suggestion algorithms for it. As a wise man once said "why reinvent the wheel, if your innovation is the rubber in the tire."
 
 ---
+
+#Balanced Protocols
+Blockchain technology is changing the value capture relationship between protocols and applications. In his post, “[Fat Prototols](http://www.usv.com/blog/fat-protocols),” Joel Monegro discusses the shifting landscape. He describes this shift by looking at historically “thin” value capture protocols (TCP/IP, HTTP, SMTP) with “fat” value capture application layers (Google, Facebook) and predicts a future of “fat” value capture protocols (Bitcoin) with “thin” value capture application layers (wallets, exchange services).
+
+*Insert illustration side by side*
+
+Past | Future
+
+We propose a third possibility for the protocol/application value capture relationship: balanced. The Open Index Protocol introduces value capture at both the protocol level and the application level. 
+
+**PROTOCOL VALUE CAPTURE**  
+Value capture from OIP’s protocol layer aligns with Monegro’s discussion of Bitcoin/Etherum value capture. OIP’s unified index blockchain (Florincoin) has two main components that drive value capture: 1) a shared data layer 2) “tokens” with speculative value.
+
+ * The value of the shared data layer is that it reduces the barrier of entry for new projects to create competing front end products and services. The network is open for permissionless use to both creators and consumers, increasing the potential quantity and value of the data contained in the blockchain.
+ * The speculative value of the tokens incentivize both protocol development (link to aw) and protocol adoption (link to JM).  
+
+In the OIP ecosystem, the “rights-holder” category of users populate the index blockchain with data. “Rights-holders” are defined as:
+
+1.  content creators/(whats the word for studios, etc)  
+1.  promoters. This category of user performs their contribution to the ecosystem a single time - either by announcing their identity, publishing new content, or sharing a link.
+
+**APPLICATION VALUE CAPTURE**  
+Value capture from OIP’s application layers differs from Monegro’s analysis. There is significant value capture available from the application layers. The OIP ecosystem requires the services of security,  storage, distribution and discovery. Unlike “rights-holders” above who contribute a single time, these ecosystem services must be provided on an ongoing basis. This category of OIP users are called “service-providers” 
+*this paragraph is unfinished*
+
+Insert OIP balanced illustration
+
+---
+
 #Technical Overview  
 The UniDex is a decentralized application (DApp) that facilitates the permissionless publishing and consumption of digital content. Behind-the-scenes, it relies on a peer-to-peer distribution network ([IPFS](IPFS)), a micropayments blockchain ([Bitcoin](Bitcoin)), and a blockchain designed specifically to store messages ([Florincoin](Florincoin)), but the applications designed to browse it are written in familiar web-technology, so they appear to function -from the users perspective- exactly the same way as web-based applications. The first two applications built for OIP/the UniDex are [Alexandria’s browser](https://alexandria.io/browser) and [Tokenly Music](https://music.tokenly.com/).  
 
@@ -334,7 +363,7 @@ Formula for calculating the fee to publish a commercial artifact:
 		1. DMCA takedown notices & other pirated content
 		2. child pornography & other widely unlawful content 
 
-#Unidex Software
+#OIP Software
 ##Daemons
 * OIP Daemon
 	* API endpoints & documentation  
