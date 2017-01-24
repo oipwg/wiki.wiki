@@ -1,6 +1,6 @@
-Introduction  
-
+1. [Introduction](Open-Index-Protocol#introduction)
 1. [An Open and Unified Index](Open-Index-Protocol#an-open-and-unified-index)
+1. [Balanced Protocols](Open-Index-Protocol#balanced-protocols)
 2. [Technical Overview](Open-Index-Protocol#technical-overview)
 3. [History](Open-Index-Protocol#history)
 4. [Rights-Holders](Open-Index-Protocol#rights-holders)
