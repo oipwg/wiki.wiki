@@ -1,6 +1,7 @@
-The **Open Index Protocol (OIP)** is an application protocol for decentralized, collaborative information and content archiving and distribution systems. OIP is the foundation of digital media [artifact publishing]() and digital information [record archiving]() in the **Universal Index**.  
+#Introduction
+The **Open Index Protocol (OIP)** is an application protocol for decentralized, collaborative information and content archiving and distribution systems. OIP is the foundation of digital media [artifact publishing](#artifact-messages) and digital information [record archiving](#historian-messages) in the **Universal Index**.  
 
-The [Universal Index](unidex.md), or UniDex, is a collaboratively managed open, unified database of browsable, searchable [Signed Messages](#signed-messages) contributed by registered [Rights-Holders](#rights-holders) to a second-generation [proof-of-work](https://en.wikipedia.org/wiki/Proof-of-work_system) [blockchain](https://en.wikipedia.org/wiki/Blockchain_(database)) and made usable through the software and services provided by an eco-system of registered [Service-Providers](). OIP is the protocol that governs the rules for publishing-to and consuming-from the UniDex.  
+The [Universal Index](unidex.md), or UniDex, is a collaboratively managed open, unified database of browsable, searchable [Signed Messages](#signed-messages) contributed by registered [Rights-Holders](#rights-holders) to a second-generation [proof-of-work](https://en.wikipedia.org/wiki/Proof-of-work_system) [blockchain](https://en.wikipedia.org/wiki/Blockchain_(database)) and made usable through the software and services provided by an eco-system of registered [Service-Providers](#service-providers). OIP is the protocol that governs the rules for publishing-to and consuming-from the UniDex.  
 
 ---
 #An Open and Unified Index
@@ -11,23 +12,21 @@ It is worth noting that the high cost of crawling and mapping the web has effect
 ---
 
 #Balanced Protocols
-Blockchain technology is changing the value capture relationship between protocols and applications. In his post, “[Fat Prototols](http://www.usv.com/blog/fat-protocols),” Joel Monegro discusses the shifting landscape. He describes this shift by looking at historically “thin” value capture protocols (TCP/IP, HTTP, SMTP) with “fat” value capture application layers (Google, Facebook) and predicts a future of “fat” value capture protocols (Bitcoin) with “thin” value capture application layers (wallets, exchange services).
+Blockchain technology is changing the value capture relationship between protocols and applications. In his post, “[Fat Prototols](http://www.usv.com/blog/fat-protocols),” Joel Monegro discusses the shifting landscape. He describes this shift by analyzing the historically “thin” value capture protocols of the world wide web (TCP/IP, HTTP, SMTP) which enabled a “fat” value capture application layer where companies like Google and Facebook provide and extract such a large portion of the produced value. He then compares this to a “fat” value capture protocol, Bitcoin, which provides a significantly valuable service, but does so almost entirely *in protocol*, thus leaving very little value to be captured by applications built on top of it. The result is that Bitcoin's application layer can be described as "thin", in regards to how much value it is able to capture.  
 
 *Insert illustration side by side*
 
-Past | Future
-
-We propose a third possibility for the protocol/application value capture relationship: balanced. The Open Index Protocol introduces value capture at both the protocol level and the application level. 
+However, not all decentralized protocols will behave this way. Bitcoin is ingenius and incredibly useful, but its designed to facilitate one specific use-case; the sending and receiving of tokens representing monetary value. As the world begins to explore applying decentralized computing technologies to new industries, it behoves us to understand that sometimes Bitcoin's "fat protocol/thin application" value relationship will apply, and in some cases the web's "thin protocol/fat application" value relationship will apply. And in others, we propose that a third possibility for the protocol/application value capture relationship: balanced. The Open Index Protocol facilitates value capture at both the protocol level and the application level. 
 
 **PROTOCOL VALUE CAPTURE**  
-Value capture from OIP’s protocol layer aligns with Monegro’s discussion of Bitcoin/Etherum value capture. OIP’s unified index blockchain (Florincoin) has two main components that drive value capture: 1) a shared data layer 2) “tokens” with speculative value.
+Value capture from OIP’s protocol layer aligns with Monegro’s discussion of Bitcoin/Ethereum value capture. OIP’s unified index blockchain (Florincoin) has two main components that drive value capture: 1) a shared data layer 2) “tokens” with speculative value.
 
- * The value of the shared data layer is that it reduces the barrier of entry for new projects to create competing front end products and services. The network is open for permissionless use to both creators and consumers, increasing the potential quantity and value of the data contained in the blockchain.
- * The speculative value of the tokens incentivize both protocol development (link to aw) and protocol adoption (link to JM).  
+ * The value of the shared data layer is that it reduces the barrier of entry for new projects to create competing front end products and services. The network is open for permissionless use to both creators and consumers, increasing the potential quantity and value of the data contained in the blockchain. Each new creator that contributes to it increases its value for all previous creators and increases the visibility of this platform for potential future creators.
+ * Publishing into this shared data layer requires spending its tokens. This relationship leads to  speculating on the value of the tokens, incentivizing both protocol development (which Albert Wenger discusses in [this article](http://continuations.com/post/148098927445/crypto-tokens-and-the-coming-age-of-protocol)) and protocol adoption (link to JM's article [about this](http://joel.mn/post/104755282493/the-shared-data-layer-of-the-blockchain)).  
 
 In the OIP ecosystem, the “rights-holder” category of users populate the index blockchain with data. “Rights-holders” are defined as:
 
-1.  content creators/(whats the word for studios, etc)  
+1.  publishers. (independent content creators/industry majors)  
 1.  promoters. This category of user performs their contribution to the ecosystem a single time - either by announcing their identity, publishing new content, or sharing a link.
 
 **APPLICATION VALUE CAPTURE**  
@@ -39,7 +38,7 @@ Insert OIP balanced illustration
 ---
 
 #Technical Overview  
-The UniDex is a decentralized application (DApp) that facilitates the permissionless publishing and consumption of digital content. Behind-the-scenes, it relies on a peer-to-peer distribution network ([IPFS](IPFS)), a micropayments blockchain ([Bitcoin](Bitcoin)), and a blockchain designed specifically to store messages ([Florincoin](Florincoin)), but the applications designed to browse it are written in familiar web-technology, so they appear to function -from the users perspective- exactly the same way as web-based applications. The first two applications built for OIP/the UniDex are [Alexandria’s browser](https://alexandria.io/browser) and [Tokenly Music](https://music.tokenly.com/).  
+The UniDex is a decentralized application (DApp) that facilitates the permissionless publishing and consumption of digital content. Behind-the-scenes, it relies on a peer-to-peer distribution network ([IPFS](https://ipfs.io/)), a micropayments blockchain ([Bitcoin](https://en.wikipedia.org/wiki/Bitcoin)), and a blockchain designed specifically to store messages ([Florincoin](http://florincoin.org/)), but the applications designed to browse it are written in familiar web-technology, so they appear to function -from the users perspective- exactly the same way as web-based applications. The first two applications built for OIP/the UniDex are [Alexandria’s browser](https://alexandria.io/browser) and [Tokenly Music](https://music.tokenly.com/).  
 
 Unlike [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol), OIP does not function as a [request-response protocol](https://en.wikipedia.org/wiki/Request%E2%80%93response), but rather a permissionless-publishing-and-consumption protocol. In other words, the protocol describes the set of rules one must follow in order to publish to the UniDex, and the set of rules one must follow in order to consume from it, and neither of these actions depend on responses from a remotely-hosted server. The result is a very real possibility of zero-downtime functionality and published content that won't disappear because someone stops paying a server bill somewhere.  
 
@@ -51,12 +50,12 @@ OIP is intended to balance the mutual needs for redundancy and efficiency. High-
 
 By sending a special type of blockchain transaction called a [Signed Message](#signed-messages), [Rights-Holders](#rights-holders) retain full control over the distribution rights of the content they publish, but because the Universal Index is stored in a blockchain, the database itself is not centrally controlled by anyone and is completely transparent to the community at-large. The actual Signed Messages in the index describe (1)commerce & tipping preferences, (2)how media files can be found and distributed to end users, (3)cataloguing and descriptive information, (4)meta tags and more.
 
-OIP resources like songs, videos, history archives, blog entries and many other kinds of digital media are identified and located in the UniDex by [Unified Index Identifiers](unified-index-identifier.md) (UIIs), using the [Uniform Resource Identifiers](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) (URI's) schemes *oips*, *oipw* and *oipe*.
+OIP resources like songs, videos, history archives, blog entries and many other kinds of digital media are identified and located in the UniDex by [Unified Index Identifiers](Unified-Index-Identifier.md) (UIIs), using the [Uniform Resource Identifiers](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) (URI's) schemes *oips*, *oipw* and *oipe*.
 
 ---
 
 #History
-Development of OIP was initiated in February 2014 by Devon Read and Amy Oliveira, founders of Blockchain Technology Group LLC[1](#links.archivechain) [2](#links.moviecoin).  Standards development was initially managed under the initial title "Project Alexandria" and then "The Decentralized Library of Alexandria" by the parners and employees of Blocktech, with significant early contributions from Ryan Taylor, Joseph Fiscella, Ryan Jordan, Skyler Ostler and Jeremiah Buddenchen. Starting in late 2016 the title Open Index Protocol was adopted and Blocktech began collaborating on OIP with other like-minded projects. The [Open Index Protocol Working Group]() was formed to manage standards development going forward.  The formal definition of OIP/1.0 is expected to be published in early 2017.  
+Development of OIP was initiated in February 2014 by Devon Read and Amy Oliveira, founders of Blockchain Technology Group LLC[1](https://forum.ethereum.org/discussion/440/archivechain-or-maybe-alexandriachain) [2](https://forum.ethereum.org/discussion/427/moviecoin-worldwide-secure-distro-of-movies-payment-system-to-connect-contentcreators-audiences).  Standards development was initially managed under the initial title "Project Alexandria" and then "The Decentralized Library of Alexandria" by the parners and employees of Blocktech, with significant early contributions from Ryan Taylor, Joseph Fiscella, Ryan Jordan, Skyler Ostler and Jeremiah Buddenchen. Starting in late 2016 the title Open Index Protocol was adopted and Blocktech began collaborating on OIP with other like-minded projects. The [Open Index Protocol Working Group]() was formed to manage standards development going forward.  The formal definition of OIP/1.0 is expected to be published in early 2017.  
 
 ---
 
@@ -218,7 +217,7 @@ Software for running an OIP-compliant mining pool to support the UniDex.
 	* [API Endpoints](https://api.alexandria.io/pool/api)
 	* [Source Code](https://github.com/dloa/unified-node-open-mining-portal)
 * To check the average *pool_margin* for the past 24 hours,
-	*  Lookup the current **block height** using the OIP Working Group's web-hosted API for the [**getMiningInfo** endpoint](https://api.alexandria.io/florincoin/getMiningInfo) ([Source Code](https://github.com/oipwg/txcomment-search-api)) and store the results as **block**  
+	*  Lookup the current **block height** using the OIP Working Group's web-hosted API for the [**getMiningInfo** endpoint](https://api.alexandria.io/alexandria/v2/getMiningInfo) ([Source Code](https://github.com/dloa/libraryd)) and store the results as **block**  
 	*  Send a *POST* to the OIP Working Group's web-hosted API for the [**historian summary** endpoint](https://api.alexandria.io/alexandria/v1/historian/summary) along with the following input:  
 <pre>
 {
