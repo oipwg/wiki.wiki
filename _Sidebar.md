@@ -1,35 +1,41 @@
-1. [Introduction](Open-Index-Protocol#introduction)
-1. [An Open and Unified Index](Open-Index-Protocol#an-open-and-unified-index)
-1. [Balanced Protocols](Open-Index-Protocol#balanced-protocols)
-2. [Technical Overview](Open-Index-Protocol#technical-overview)
-3. [History](Open-Index-Protocol#history)
-4. [Rights-Holders](Open-Index-Protocol#rights-holders)
-	2. [Publishers](Open-Index-Protocol#publishers)
-	3. Historians
-5. [Signed-Messages](Open-Index-Protocol#signed-messages)
-	1. [Rights-Holder Registration](Open-Index-Protocol#rights-holder-registration-messages)
-	2. [Service-Provider Registration](Open-Index-Protocol#service-provider-registration-messages)
-	3. [Historian Archives](Open-Index-Protocol#historian-messages)
-	4. [Content Artifacts](Open-Index-Protocol#artifact-messages)
-6. [Service-Providers](Open-Index-Protocol#service-providers)
+
+1. [Introduction](main.md)
+2. [An Open and Unified Index](unified-index.md)
+	1. Searchable, browsable, transparent index
+	2. Artifacts
+	3. Content creators "cloud rights locker"
+	4. Publish Once, Share Anywhere
+	5. Subscriptions
+	6. [Unified Index Identifiers (UIIs)]()
+	7. [Namespace Registration and Resolution](Open-Index-Protocol#the-unidex-namespace)
+3. [The Open Index Protocol Daemon]()
+	1. Localhost vs Web Host
+	2. API endpoints
+	3. Dependencies
+	4. Repos
+4. [Balanced Protocols](balanced-protocols.md)
+	1. Captured value vs transmitted value
+	2. ["Fat Protocols" by Joel Monegro]()
+	3. Balanced value capture
+5. [Index Security](index-security.md)
+	1. Sustainable self-reliance
+	2. Zero censorship
+	3. [Legal compliance](Open-Index-Protocol#blacklists)
+6. [Specification]()
+	1. Message Syntax and Database Schema
+	2. [Fees and Formulae](Open-Index-Protocol#artifact-publishing-fee-calculation)
+	3. Sequence of Operations
+7. Current Status
+8. [Service-Providers](service-providers.md)
 	1. [Retailers *(Branded Interfaces)*](Open-Index-Protocol#retailers)
+		1. Alexandria.io
+		2. Tokenly Music
+		3. eVue
+		4. WeGetMusic 
 	2. [Promoters *(Social Media Affiliates)*](Open-Index-Protocol#promoters)
 	3. [Mining Pools](Open-Index-Protocol#mining-pools)
 	4. [Autominers](Open-Index-Protocol#autominers)
 	5. Ad-Providers
-7. [The Unidex Namespace](Open-Index-Protocol#the-unidex-namespace)
-8. [Fees](Open-Index-Protocol#fees)
-	1. Calculating the cost of a token
-	2. Name registration fee calculation
-	3. [Artifact Publishing fee calculation](Open-Index-Protocol#artifact-publishing-fee-calculation) 
-9. [Subscriptions](Open-Index-Protocol#subscriptions)
-	1. Publisher subscriptions
-	2. Taste-Makers
-	3. [Blacklists](Open-Index-Protocol#blacklists)
-10. [Unidex Software](Open-Index-Protocol#unidex-software)
-	1. [Daemons](Open-Index-Protocol#daemons)
-	2. [Web-Applications and User Interfaces](Open-Index-Protocol#web-applications-and-user-interfaces)  
-		1. [Media players](Open-Index-Protocol#media-players)
-		2. [Media Search Engines](Open-Index-Protocol#media-search-engines)
-		3. [Web Browser Extensions](Open-Index-Protocol#web-browser-extensions)
-11. Full Sequence of Operations
+9. [Open Index Protocol Working Group]()
+	1. Few rules, total consensus
+	2. Subscribable lists for voluntary legal compliance
