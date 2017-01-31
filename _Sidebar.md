@@ -1,12 +1,11 @@
-
 1. [Introduction](main.md)
-2. [An Open and Unified Index](unified-index.md)
-	1. Searchable, browsable, transparent index
+2. [An Open and Universal Index](universal-index.md)
+	1. Searchable, browsable, unified and transparent index
 	2. Artifacts
 	3. Content creators "cloud rights locker"
 	4. Publish Once, Share Anywhere
 	5. Subscriptions
-	6. [Unified Index Identifiers (UIIs)]()
+	6. [Universal Index Identifiers (UIIs)]()
 	7. [Namespace Registration and Resolution](Open-Index-Protocol#the-unidex-namespace)
 3. [The Open Index Protocol Daemon]()
 	1. Localhost vs Web Host
