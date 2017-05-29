@@ -1,4 +1,4 @@
-###UIIs
+### UIIs  
 A Unified Index Identifier (UII), commonly termed a UniDex Address, is a reference to a resource in the Universal Index that specifies, at a minimum, an **OIPTXID**, a cryptographic hash identifying the transaction in the protocol-specified blockchain where the beginning of a [Signed Message]() (SM) can be located. Properly formed and sent **Signed Messages** result in the creation of new [UniDex resources](unidex.md#resources). The most common type, **Artifacts**, are used for the permissionless publishing and consumption of digital media, supporting both free and commercial distribution.
 
 Optionally, the UII can also specify the application the user wishes to use to browse the specified Artifact. The UII can also, optionally, specify an action that should be done with the Artifact, or a specified fragment of it.  
@@ -9,7 +9,7 @@ UIIs share a number of commonalities with URLs, some URLs point to UIIs hosted o
 
 Most unidex browsers display the UII of an artifact above it in an address bar, in the same way web browsers display the URL of a web page, but in some specialized applications it may be more appropriate to display the UII in other ways. A typical UII could have the form **oipw:alexandria/exampleVlogger/latest/**, which indicates a protocol (oipw), an application (alexandria), a Universal Publisher Name (exampleVlogger), and a Publishers Artifact Name (latest).
 
-####Syntax
+#### Syntax
 
 Every OIP UII conforms to the following syntax:  
 <pre>
